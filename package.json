@@ -1,0 +1,24 @@
+{
+  "name": "book-store-web",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rafsofe/Book-Store-Web.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/rafsofe/Book-Store-Web/issues"
+  },
+  "homepage": "https://github.com/rafsofe/Book-Store-Web#readme",
+  "devDependencies": {
+    "cypress": "^15.1.0",
+    "cypress-file-upload": "^5.0.8"
+  }
+}
